@@ -11,6 +11,9 @@
 # production
 /build
 
+# backups locales (demasiado pesados para GitHub)
+/copias/*.zip
+
 # misc
 .DS_Store
 .env.local

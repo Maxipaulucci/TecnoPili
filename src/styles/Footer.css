@@ -1,0 +1,416 @@
+/* Estilos para el footer */
+.footer {
+  background: #F9E04A;
+  color: #2c3e50;
+  padding: 60px 0;
+  margin-top: auto;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  position: relative;
+}
+
+/* Logos de la empresa */
+.app-logos {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 150px;
+  z-index: 0;
+}
+
+.logo-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: center;
+}
+
+.app-logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  object-fit: contain;
+  background: rgba(44, 62, 80, 0.1);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(44, 62, 80, 0.2);
+  padding: 5px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.app-logo:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  background: rgba(44, 62, 80, 0.2);
+}
+
+/* Categorías de servicios */
+.services-categories {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  background: rgba(44, 62, 80, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(44, 62, 80, 0.2);
+  padding: 12px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  min-width: 220px;
+  max-width: 270px;
+  z-index: 1;
+}
+
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+}
+
+/* Los estilos de .service-icon y .service-text están en ServicesCategories.css */
+
+/* Redes sociales */
+.social-section {
+  flex: 0 0 auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 150px;
+  z-index: 0;
+}
+
+.social-section h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.social-links a {
+  width: 45px;
+  height: 45px;
+  background: rgba(44, 62, 80, 0.2);
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(44, 62, 80, 0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2c3e50;
+  font-size: 18px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.social-links a i {
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.social-links a:hover {
+  background: rgba(44, 62, 80, 0.3);
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive design para tablets (1024px - 769px) */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .footer {
+    padding: 50px 0;
+  }
+  
+  .footer-container {
+    flex-direction: row;
+    gap: 20px;
+    align-items: flex-start;
+    position: relative;
+  }
+  
+  .logo-container {
+    flex-direction: row;
+    gap: 15px;
+    min-width: 140px;
+  }
+  
+  .app-logo {
+    width: 70px;
+    height: 70px;
+    padding: 4px;
+  }
+  
+  .services-categories {
+    position: static;
+    transform: none;
+    margin: 0 auto;
+    min-width: 200px;
+    max-width: 250px;
+    padding: 10px 15px;
+  }
+  
+  .service-item {
+    justify-content: center;
+    gap: 6px;
+  }
+  
+  .service-icon {
+    width: 26px !important;
+    height: 26px !important;
+    font-size: 13px !important;
+  }
+  
+  .service-text {
+    font-size: 12px !important;
+    min-width: 100px !important;
+  }
+  
+  .social-section {
+    min-width: 140px;
+  }
+  
+  .social-section h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+  
+  .social-links {
+    gap: 8px;
+  }
+  
+  .social-links a {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+  
+  .social-links a i {
+    font-size: 16px;
+  }
+}
+
+/* Responsive design para el footer */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+    position: relative;
+  }
+  
+  .services-categories {
+    position: static;
+    transform: none;
+    margin: 0 auto;
+  }
+  
+  .social-section {
+    text-align: center;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+  
+  .service-item {
+    justify-content: center;
+  }
+  
+  .logo-container {
+    align-items: center;
+    flex-direction: row;
+  }
+  
+  .social-links a {
+    width: 42px;
+    height: 42px;
+    font-size: 17px;
+  }
+  
+  .social-links a i {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 35px 0;
+  }
+  
+  .footer-container {
+    padding: 0 15px;
+    gap: 20px;
+    position: relative;
+  }
+  
+  .services-categories {
+    position: static;
+    transform: none;
+    margin: 0 auto;
+  }
+  
+  .app-logo {
+    width: 60px;
+    height: 60px;
+    padding: 3px;
+  }
+  
+  .logo-container {
+    gap: 12px;
+    flex-direction: row;
+  }
+  
+  /* Los estilos responsive de .service-icon y .service-text están en ServicesCategories.css */
+  
+  .social-links a {
+    width: 38px;
+    height: 38px;
+    font-size: 15px;
+  }
+  
+  .social-links a i {
+    font-size: 15px;
+  }
+}
+
+/* Estilos para el footer de copyright */
+.copyright-footer {
+  background: #000000;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.copyright-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.copyright-container p {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+}
+
+/* Responsive para el footer de copyright */
+@media (max-width: 480px) {
+  .copyright-footer {
+    padding: 12px 0;
+  }
+  
+  .copyright-container p {
+    font-size: 12px;
+  }
+}
+
+/* Estilos para el modal de logos */
+.logo-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  animation: fadeIn 0.3s ease;
+}
+
+.logo-modal-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  animation: slideIn 0.3s ease;
+}
+
+.logo-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #666;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  z-index: 10001;
+}
+
+.logo-modal-close:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.logo-modal-image {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Responsive para el modal */
+@media (max-width: 768px) {
+  .logo-modal-content {
+    max-width: 95%;
+    padding: 15px;
+  }
+  
+  .logo-modal-close {
+    top: 5px;
+    right: 10px;
+    font-size: 20px;
+  }
+}

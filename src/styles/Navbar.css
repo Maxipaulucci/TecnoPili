@@ -1,0 +1,513 @@
+/* Estilos para la barra de navegación */
+.navbar {
+  background: #F9E04A;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: none;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 15px 20px;
+  position: relative;
+  min-height: 70px;
+}
+
+@media (min-width: 769px) {
+  .nav-container {
+    justify-content: flex-start;
+  }
+  
+  .nav-menu {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: auto;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+}
+
+.nav-brand {
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+/* Estilos específicos para TECNO PILI */
+.tecno-pili-brand {
+  color: #2c3e50;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  background: transparent;
+  position: relative;
+  left: auto;
+  z-index: 2;
+  flex-shrink: 0;
+  margin-right: auto;
+}
+
+.nav-brand:hover {
+  color: #3498db;
+}
+
+.tecno-pili-brand:hover {
+  color: #3498db;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+  background: rgba(52, 152, 219, 0.1);
+}
+
+/* Botón hamburguesa */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  padding: 5px;
+  z-index: 1001;
+}
+
+.hamburger-line {
+  width: 25px;
+  height: 3px;
+  background-color: #2c3e50;
+  margin: 3px 0;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+.hamburger-line.active:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger-line.active:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-line.active:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -6px);
+}
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-menu li {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+  padding: 10px 0;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.nav-menu a:hover {
+  color: #3498db;
+}
+
+.nav-menu a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #3498db;
+  transition: width 0.3s ease;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+/* Segundo emoji de fuego (anula la línea del hover) */
+.nav-menu a.nav-placards::after {
+  content: '🔥' !important;
+  position: absolute !important;
+  left: -8px !important;
+  bottom: -8px !important;
+  transform: rotate(-15deg) !important;
+  font-size: 14px !important;
+  animation: fireMove 1.5s ease-in-out infinite reverse !important;
+  opacity: 0.8 !important;
+  width: auto !important;
+  height: auto !important;
+  background-color: transparent !important;
+  top: auto !important;
+  right: auto !important;
+  z-index: 101 !important;
+}
+
+
+
+/* Estilo de fondo compartido para botones de categoría */
+.nav-category {
+  background: linear-gradient(135deg, #667eea, #764ba2) !important;
+  color: white !important;
+  padding: 10px 20px !important;
+  border-radius: 25px !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4), 0 0 20px rgba(118, 75, 162, 0.3) !important;
+  transition: all 0.3s ease !important;
+  border: 2px solid #764ba2 !important;
+  position: relative !important;
+  overflow: visible !important;
+  animation: placardsPulse 2s ease-in-out infinite !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  z-index: 100 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.nav-category:hover {
+  background: linear-gradient(135deg, #764ba2, #667eea) !important;
+  transform: translateY(-3px) scale(1.05) !important;
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6), 0 0 30px rgba(118, 75, 162, 0.5) !important;
+  border-color: #5a4a8a !important;
+  color: white !important;
+}
+
+.nav-menu a.nav-category:not(.nav-placards)::after {
+  display: none;
+}
+
+/* Fueguitos solo en Placards */
+.nav-placards::before {
+  content: '🔥' !important;
+  position: absolute !important;
+  left: -15px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  font-size: 14px !important;
+  animation: fireMove 1.5s ease-in-out infinite !important;
+  opacity: 0.8 !important;
+  z-index: 101 !important;
+}
+
+/* Crear el tercer emoji usando un span dentro del botón */
+.nav-placards .fire-right {
+  position: absolute !important;
+  right: -15px !important;
+  top: 50% !important;
+  transform: translateY(-50%) rotate(25deg) !important;
+  font-size: 14px !important;
+  animation: fireMove 1.5s ease-in-out infinite !important;
+  opacity: 0.8 !important;
+  pointer-events: none !important;
+  z-index: 101 !important;
+}
+
+
+
+
+
+/* Animaciones para el botón Placards */
+@keyframes placardsPulse {
+  0%, 100% {
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4), 0 0 20px rgba(118, 75, 162, 0.3);
+  }
+  50% {
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.6), 0 0 30px rgba(118, 75, 162, 0.5);
+  }
+}
+
+@keyframes fireMove {
+  0%, 100% {
+    transform: translateY(-50%) scale(1);
+  }
+  50% {
+    transform: translateY(-50%) scale(1.2);
+  }
+}
+
+
+
+/* Responsive para tablets (1024px - 769px) */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .nav-container {
+    justify-content: space-between;
+    position: relative;
+    padding: 12px 20px;
+  }
+  
+  .nav-brand {
+    font-size: 26px;
+  }
+  
+  .tecno-pili-brand {
+    font-size: 26px;
+    padding: 8px 12px;
+  }
+  
+  .nav-category {
+    padding: 8px 16px !important;
+    font-size: 14px !important;
+  }
+  
+  .nav-placards::before,
+  .nav-placards::after {
+    font-size: 12px !important;
+  }
+  
+  .hamburger {
+    display: none;
+  }
+  
+  .nav-menu {
+    position: static;
+    flex-direction: row;
+    background-color: transparent;
+    width: auto;
+    text-align: center;
+    box-shadow: none;
+    padding: 0;
+    border-radius: 0;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    gap: 20px;
+    overflow: visible;
+  }
+  
+  .nav-menu li {
+    margin: 0;
+  }
+  
+  .nav-menu a {
+    font-size: 14px;
+    padding: 8px 12px;
+    display: block;
+    border-bottom: none;
+  }
+  
+  .nav-menu a::after {
+    display: block;
+  }
+  
+  .nav-menu a:hover {
+    background-color: transparent;
+  }
+}
+
+/* Responsive para la barra de navegación - móviles y tablets */
+@media (max-width: 1024px) {
+  .nav-container {
+    justify-content: space-between;
+    position: relative;
+  }
+  
+  .nav-category {
+    padding: 8px 16px !important;
+    font-size: 14px !important;
+  }
+  
+  .nav-placards::before,
+  .nav-placards::after {
+    font-size: 12px !important;
+  }
+  
+
+  
+  .hamburger {
+    display: flex;
+    z-index: 1002;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    flex-direction: column;
+    background-color: #F9E04A;
+    width: 250px;
+    text-align: left;
+    box-shadow: 0 10px 27px rgba(0, 0, 0, 0.1);
+    padding: 20px 0;
+    border-radius: 0 0 10px 10px;
+    opacity: 0;
+    visibility: hidden;
+    gap: 0;
+    overflow: visible;
+    z-index: 1000;
+  }
+  
+  .nav-menu.active {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  /* Overlay para cuando el menú está abierto */
+  .nav-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease-in-out;
+    z-index: 999;
+    cursor: pointer;
+  }
+  
+  .nav-overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+
+  
+
+  
+  .nav-menu li {
+    margin: 0;
+  }
+  
+  .nav-menu a {
+    font-size: 16px;
+    padding: 15px 25px;
+    display: block;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  
+  .nav-menu a:last-child {
+    border-bottom: none;
+  }
+  
+  .nav-menu a::after {
+    display: none;
+  }
+  
+  .nav-menu a:hover {
+    background-color: #F0D83A;
+  }
+  
+  /* Botones de categoría en móvil */
+  .nav-menu .nav-category {
+    display: inline-flex !important;
+    width: auto !important;
+    margin: 10px 35px !important;
+    text-align: center !important;
+    border-radius: 20px !important;
+    position: relative !important;
+    padding: 10px 20px !important;
+    overflow: visible !important;
+    border-bottom: none !important;
+  }
+  
+  .nav-menu .nav-category:hover {
+    background: linear-gradient(135deg, #764ba2, #667eea) !important;
+  }
+  
+  /* Ajustar emojis de fuego para móvil (solo Placards) */
+  .nav-menu .nav-placards::before {
+    left: -8px !important;
+    font-size: 11px !important;
+    z-index: 10 !important;
+  }
+  
+  .nav-menu .nav-placards::after {
+    left: -4px !important;
+    font-size: 11px !important;
+    z-index: 10 !important;
+  }
+  
+  .nav-menu .nav-placards .fire-right {
+    right: -8px !important;
+    font-size: 11px !important;
+    z-index: 10 !important;
+  }
+}
+
+
+
+
+/* Pantallas grandes - menú normal visible, categorías centradas, marca a la izquierda */
+@media (min-width: 1025px) {
+  .hamburger {
+    display: none;
+  }
+
+  .nav-container {
+    justify-content: flex-start;
+  }
+  
+  .nav-menu {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: row;
+    background-color: transparent;
+    width: auto;
+    text-align: center;
+    transition: none;
+    box-shadow: none;
+    padding: 0;
+    border-radius: 0;
+    opacity: 1;
+    visibility: visible;
+    gap: 30px;
+    overflow: visible;
+  }
+  
+  .nav-menu li {
+    margin: 0;
+  }
+  
+  .nav-menu a {
+    font-size: 16px;
+    padding: 10px 15px;
+    display: block;
+    border-bottom: none;
+  }
+  
+  .nav-menu a::after {
+    display: block;
+  }
+  
+  .nav-menu a:hover {
+    background-color: transparent;
+  }
+}

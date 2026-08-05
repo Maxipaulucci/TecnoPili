@@ -1,0 +1,1005 @@
+/* Estilos para las secciones de productos */
+.products-section {
+  padding: 80px 0;
+  background-color: #F9E04A;
+}
+
+/* Estilos para la sección de comentarios de clientes */
+.client-comments-section {
+  padding: 80px 0;
+  background-color: #E6D142;
+}
+
+.client-comments-section .section-title {
+  font-size: 36px;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+.comments-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Layout de comentarios */
+.comments-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 40px;
+  align-items: center;
+}
+
+.comments-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.comments-row.single-comment {
+  justify-content: center;
+}
+
+/* Tarjetas de comentarios */
+.comment-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  width: fit-content;
+  max-width: 400px;
+  height: fit-content;
+}
+
+.comment-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Imágenes de comentarios */
+.comment-image {
+  width: auto;
+  height: auto;
+  max-width: 400px;
+  max-height: 300px;
+  display: block;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.comment-card:hover .comment-image {
+  transform: scale(1.05);
+}
+
+/* Responsive para comentarios */
+@media (max-width: 768px) {
+  .comments-layout {
+    gap: 30px;
+    margin-top: 30px;
+  }
+  
+  .comments-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .comment-card {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+  
+  .comment-image {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Modal de comentarios */
+.comment-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  backdrop-filter: blur(5px);
+}
+
+.comment-modal-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.comment-modal-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 2001;
+}
+
+.comment-modal-close:hover {
+  background: rgba(0, 0, 0, 0.9);
+  transform: scale(1.1);
+}
+
+.comment-modal-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+/* Responsive para modal de comentarios */
+@media (max-width: 768px) {
+  .comment-modal-content {
+    max-width: 95%;
+    max-height: 95%;
+  }
+  
+  .comment-modal-close {
+    top: 10px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+  }
+}
+
+.products-section:nth-child(even) {
+  background-color: #E6D142;
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-title {
+  font-size: 36px;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #666;
+  text-align: center;
+  margin-bottom: 50px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* Estilos para subsecciones de placards */
+.placards-subsection {
+  margin-bottom: 60px;
+}
+
+.placards-subsection:last-child {
+  margin-bottom: 0;
+}
+
+.subsection-title {
+  font-size: 28px;
+  color: #34495e;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+.subsection-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(135deg, #8B4513, #D2691E);
+  border-radius: 2px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 40px;
+  justify-items: center;
+}
+
+/* Placeholders para productos */
+.product-placeholder {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  height: 500px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-placeholder:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.placeholder-image {
+  width: 100%;
+  height: 280px;
+  background: linear-gradient(135deg, #e0e0e0, #f0f0f0);
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.placeholder-image::before {
+  content: '📷';
+  font-size: 48px;
+  color: #999;
+  display: none;
+}
+
+/* Cuando hay una imagen de fondo, ocultar el emoji */
+.placeholder-image[style*="background-image"]::before {
+  display: none;
+}
+
+.placeholder-content {
+  padding: 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-height: 170px;
+}
+
+.placeholder-content h3 {
+  font-size: 20px;
+  color: #2c3e50;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+.placeholder-content p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Estilos específicos para cada sección */
+.featured-section {
+  background-color: #F9E04A;
+}
+
+.featured-section .products-grid {
+  justify-content: center;
+  justify-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.placards-section {
+  background-color: #F9E04A;
+}
+
+.kitchen-section {
+  background-color: #F9E04A;
+}
+
+.bedroom-section {
+  background-color: #F9E04A;
+}
+
+.living-section {
+  background-color: #F9E04A;
+}
+
+.entretenimiento-section {
+  background-color: #F9E04A;
+}
+
+/* Estilos especiales para el título de Placards */
+.placards-title {
+  background: linear-gradient(135deg, #667eea, #764ba2) !important;
+  color: white !important;
+  padding: 15px 30px !important;
+  border-radius: 30px !important;
+  font-weight: 700 !important;
+  font-size: 36px !important;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4), 0 0 30px rgba(118, 75, 162, 0.3) !important;
+  border: 3px solid #764ba2 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  animation: placardsTitlePulse 3s ease-in-out infinite !important;
+  text-transform: uppercase !important;
+  letter-spacing: 2px !important;
+  display: block !important;
+  margin: 0 auto 20px auto !important;
+  text-align: center !important;
+  width: fit-content !important;
+}
+
+.placards-title::before {
+  content: '🔥' !important;
+  position: absolute !important;
+  left: -30px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  font-size: 20px !important;
+  animation: fireMove 2s ease-in-out infinite !important;
+  opacity: 0.9 !important;
+}
+
+.placards-title::after {
+  content: '🔥' !important;
+  position: absolute !important;
+  right: -30px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  font-size: 20px !important;
+  animation: fireMove 2s ease-in-out infinite reverse !important;
+  opacity: 0.9 !important;
+}
+
+/* Animación para el título de Placards */
+@keyframes placardsTitlePulse {
+  0%, 100% {
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4), 0 0 30px rgba(118, 75, 162, 0.3);
+  }
+  50% {
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6), 0 0 40px rgba(118, 75, 162, 0.5);
+  }
+}
+
+/* Estilos para el contenedor del subtítulo de Placards */
+.placards-subtitle-container {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-bottom: 50px !important;
+  padding: 20px !important;
+}
+
+.placards-subtitle {
+  background: linear-gradient(135deg, #FF6B6B, #FF8E53, #FFB347) !important;
+  color: white !important;
+  padding: 15px 25px !important;
+  border-radius: 25px !important;
+  font-weight: 600 !important;
+  font-size: 20px !important;
+  box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4), 0 0 35px rgba(255, 142, 83, 0.3) !important;
+  border: 2px solid #FF8E53 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  animation: subtitleGlow 4s ease-in-out infinite !important;
+  text-transform: none !important;
+  letter-spacing: 1px !important;
+  display: inline-block !important;
+  margin: 0 !important;
+  text-align: center !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.placards-subtitle::before {
+  content: '⭐' !important;
+  position: absolute !important;
+  left: -25px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  font-size: 18px !important;
+  animation: starTwinkle 2s ease-in-out infinite !important;
+  opacity: 0.9 !important;
+}
+
+.placards-subtitle::after {
+  content: '⭐' !important;
+  position: absolute !important;
+  right: -25px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  font-size: 18px !important;
+  animation: starTwinkle 2s ease-in-out infinite reverse !important;
+  opacity: 0.9 !important;
+}
+
+/* Animación para el subtítulo */
+@keyframes subtitleGlow {
+  0%, 100% {
+    box-shadow: 0 8px 25px rgba(255, 107, 107, 0.4), 0 0 35px rgba(255, 142, 83, 0.3);
+  }
+  50% {
+    box-shadow: 0 8px 25px rgba(255, 107, 107, 0.6), 0 0 45px rgba(255, 142, 83, 0.5);
+  }
+}
+
+@keyframes starTwinkle {
+  0%, 100% {
+    opacity: 0.9;
+    transform: translateY(-50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.2);
+  }
+}
+
+/* Estilos para los nombres de productos de placards */
+.placards-section .product-name-container {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-bottom: 10px !important;
+  padding: 8px !important;
+}
+
+.placards-section .product-name {
+  background: linear-gradient(135deg, #F9E04A, #E6D142, #D4C23A) !important;
+  color: #2c3e50 !important;
+  padding: 8px 15px !important;
+  border-radius: 20px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  box-shadow: 0 4px 15px rgba(249, 224, 74, 0.4), 0 0 20px rgba(230, 209, 66, 0.3) !important;
+  border: 2px solid #E6D142 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  animation: productNameGlow 3s ease-in-out infinite !important;
+  text-transform: none !important;
+  letter-spacing: 0.5px !important;
+  display: inline-block !important;
+  margin: 0 !important;
+  text-align: center !important;
+  backdrop-filter: blur(5px) !important;
+  transition: all 0.3s ease !important;
+  white-space: pre-line !important;
+}
+
+.placards-section .product-name:hover {
+  transform: translateY(-2px) scale(1.05) !important;
+  box-shadow: 0 6px 20px rgba(249, 224, 74, 0.6), 0 0 25px rgba(230, 209, 66, 0.5) !important;
+}
+
+/* Estilos para los nombres de productos de destacados (también placards) */
+.featured-section .product-name-container {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-bottom: 10px !important;
+  padding: 8px !important;
+}
+
+.featured-section .product-name {
+  background: linear-gradient(135deg, #F9E04A, #E6D142, #D4C23A) !important;
+  color: #2c3e50 !important;
+  padding: 8px 15px !important;
+  border-radius: 20px !important;
+  font-weight: 600 !important;
+  font-size: 16px !important;
+  box-shadow: 0 4px 15px rgba(249, 224, 74, 0.4), 0 0 20px rgba(230, 209, 66, 0.3) !important;
+  border: 2px solid #E6D142 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  animation: productNameGlow 3s ease-in-out infinite !important;
+  text-transform: none !important;
+  letter-spacing: 0.5px !important;
+  display: inline-block !important;
+  margin: 0 !important;
+  text-align: center !important;
+  backdrop-filter: blur(5px) !important;
+  transition: all 0.3s ease !important;
+  white-space: pre-line !important;
+}
+
+.featured-section .product-name:hover {
+  transform: translateY(-2px) scale(1.05) !important;
+  box-shadow: 0 6px 20px rgba(249, 224, 74, 0.6), 0 0 25px rgba(230, 209, 66, 0.5) !important;
+}
+
+/* Estilos para los precios de productos destacados (también placards) */
+.featured-section .product-price-container {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-top: 10px !important;
+  padding: 5px !important;
+}
+
+.featured-section .product-price {
+  background: linear-gradient(135deg, #FF8C00, #FF7F00, #FF6A00) !important;
+  color: white !important;
+  padding: 6px 12px !important;
+  border-radius: 15px !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  box-shadow: 0 3px 12px rgba(255, 140, 0, 0.4), 0 0 15px rgba(255, 127, 0, 0.3) !important;
+  border: 2px solid #FF7F00 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  animation: priceGlow 2.5s ease-in-out infinite !important;
+  text-transform: none !important;
+  letter-spacing: 0.5px !important;
+  display: inline-block !important;
+  margin: 0 !important;
+  text-align: center !important;
+  backdrop-filter: blur(3px) !important;
+  transition: all 0.3s ease !important;
+}
+
+.featured-section .product-price:hover {
+  transform: translateY(-1px) scale(1.03) !important;
+  box-shadow: 0 4px 15px rgba(255, 140, 0, 0.6), 0 0 20px rgba(255, 127, 0, 0.5) !important;
+}
+
+/* Animación para los nombres de productos */
+@keyframes productNameGlow {
+  0%, 100% {
+    box-shadow: 0 4px 15px rgba(249, 224, 74, 0.4), 0 0 20px rgba(230, 209, 66, 0.3);
+  }
+  50% {
+    box-shadow: 0 4px 15px rgba(249, 224, 74, 0.6), 0 0 25px rgba(230, 209, 66, 0.5);
+  }
+}
+
+/* Estilos para los precios de productos de placards */
+.placards-section .product-price-container {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-top: 10px !important;
+  padding: 5px !important;
+}
+
+.placards-section .product-price {
+  background: linear-gradient(135deg, #FF8C00, #FF7F00, #FF6A00) !important;
+  color: white !important;
+  padding: 6px 12px !important;
+  border-radius: 15px !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  box-shadow: 0 3px 12px rgba(255, 140, 0, 0.4), 0 0 15px rgba(255, 127, 0, 0.3) !important;
+  border: 2px solid #FF7F00 !important;
+  position: relative !important;
+  overflow: hidden !important;
+  animation: priceGlow 2.5s ease-in-out infinite !important;
+  text-transform: none !important;
+  letter-spacing: 0.5px !important;
+  display: inline-block !important;
+  margin: 0 !important;
+  text-align: center !important;
+  backdrop-filter: blur(3px) !important;
+  transition: all 0.3s ease !important;
+}
+
+.placards-section .product-price:hover {
+  transform: translateY(-1px) scale(1.03) !important;
+  box-shadow: 0 4px 15px rgba(255, 140, 0, 0.6), 0 0 20px rgba(255, 127, 0, 0.5) !important;
+}
+
+/* Animación para los precios */
+@keyframes priceGlow {
+  0%, 100% {
+    box-shadow: 0 3px 12px rgba(255, 140, 0, 0.4), 0 0 15px rgba(255, 127, 0, 0.3);
+  }
+  50% {
+    box-shadow: 0 3px 12px rgba(255, 140, 0, 0.6), 0 0 20px rgba(255, 127, 0, 0.5);
+  }
+}
+
+/* Animaciones para ocultar productos */
+.products-grid.hiding {
+  animation: fadeOut 0.8s ease-in-out;
+}
+
+@keyframes fadeOut {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+
+/* Estilos para productos adicionales */
+.additional-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+  transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+  justify-items: center;
+}
+
+.additional-products.hiding {
+  animation: fadeOut 0.8s ease-in-out;
+}
+
+.products-grid {
+  transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+}
+
+/* Estilos para el botón "Ver más" */
+.show-more-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.show-more-button {
+  background: #E6D142;
+  color: #2c3e50;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(230, 209, 66, 0.3);
+}
+
+.show-more-button:hover {
+  background: #F9E04A;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(230, 209, 66, 0.4);
+}
+
+.show-more-button:active {
+  transform: translateY(0);
+}
+
+/* Estilos específicos para botones en sección de placards */
+.placards-section .show-more-button {
+  background: #E6D142;
+  color: #2c3e50;
+  box-shadow: 0 4px 15px rgba(230, 209, 66, 0.3);
+}
+
+.placards-section .show-more-button:hover {
+  background: #F9E04A;
+  box-shadow: 0 6px 20px rgba(230, 209, 66, 0.4);
+}
+
+/* Estilos específicos para botones en sección de cocina */
+.kitchen-section .show-more-button {
+  background: #E6D142;
+  color: #2c3e50;
+  box-shadow: 0 4px 15px rgba(230, 209, 66, 0.3);
+}
+
+.kitchen-section .show-more-button:hover {
+  background: #F9E04A;
+  box-shadow: 0 6px 20px rgba(230, 209, 66, 0.4);
+}
+
+/* Estilos específicos para botones en sección de dormitorio */
+.bedroom-section .show-more-button {
+  background: #F9E04A;
+  color: #2c3e50;
+  box-shadow: 0 4px 15px rgba(249, 224, 74, 0.3);
+}
+
+.bedroom-section .show-more-button:hover {
+  background: #E6D142;
+  box-shadow: 0 6px 20px rgba(249, 224, 74, 0.4);
+}
+
+/* Estilos específicos para botones en sección de living */
+.living-section .show-more-button {
+  background: #E6D142;
+  color: #2c3e50;
+  box-shadow: 0 4px 15px rgba(230, 209, 66, 0.3);
+}
+
+.living-section .show-more-button:hover {
+  background: #F9E04A;
+  box-shadow: 0 6px 20px rgba(230, 209, 66, 0.4);
+}
+
+/* Estilos específicos para botones en sección de entretenimiento */
+.entretenimiento-section .show-more-button {
+  background: #F9E04A;
+  color: #2c3e50;
+  box-shadow: 0 4px 15px rgba(249, 224, 74, 0.3);
+}
+
+.entretenimiento-section .show-more-button:hover {
+  background: #E6D142;
+  box-shadow: 0 6px 20px rgba(249, 224, 74, 0.4);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets (1024px - 769px) */
+@media (max-width: 1024px) and (min-width: 769px) {
+  .products-section {
+    padding: 60px 0;
+  }
+  
+  .section-title {
+    font-size: 32px;
+  }
+  
+  .section-subtitle {
+    font-size: 16px;
+    margin-bottom: 40px;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .product-placeholder {
+    width: 320px;
+    height: 450px;
+    margin: 0 auto;
+  }
+  
+  .placeholder-image {
+    height: 250px;
+  }
+  
+  .placeholder-content {
+    padding: 15px;
+    min-height: 150px;
+  }
+  
+  .placeholder-content h3 {
+    font-size: 18px;
+  }
+  
+  .placeholder-content p {
+    font-size: 14px;
+  }
+  
+  .additional-products {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .additional-products .product-placeholder {
+    width: 320px;
+    height: 450px;
+    margin: 0 auto;
+  }
+  
+  .show-more-button {
+    padding: 10px 25px;
+    font-size: 15px;
+  }
+  
+  /* Títulos y subtítulos de placards en tablets */
+  .placards-title {
+    padding: 12px 25px !important;
+    font-size: 30px !important;
+    letter-spacing: 1.5px !important;
+  }
+  
+  .placards-title::before,
+  .placards-title::after {
+    font-size: 16px !important;
+  }
+  
+  .placards-subtitle {
+    padding: 12px 20px !important;
+    font-size: 18px !important;
+    letter-spacing: 1px !important;
+  }
+  
+  .placards-subtitle::before,
+  .placards-subtitle::after {
+    font-size: 14px !important;
+  }
+  
+  /* Nombres y precios de productos en tablets */
+  .placards-section .product-name,
+  .featured-section .product-name {
+    padding: 6px 12px !important;
+    font-size: 14px !important;
+    letter-spacing: 0.5px !important;
+  }
+  
+  .placards-section .product-price,
+  .featured-section .product-price {
+    padding: 5px 10px !important;
+    font-size: 12px !important;
+    letter-spacing: 0.5px !important;
+  }
+  
+  /* Subsecciones en tablets */
+  .placards-subsection {
+    margin-bottom: 40px;
+  }
+  
+  .subsection-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .subsection-title::after {
+    width: 60px;
+  }
+  
+  /* Comentarios en tablets */
+  .comments-layout {
+    gap: 30px;
+    margin-top: 30px;
+  }
+  
+  .comments-row {
+    gap: 15px;
+  }
+  
+  .comment-card {
+    max-width: 350px;
+  }
+  
+  .comment-image {
+    max-width: 350px;
+    max-height: 250px;
+  }
+}
+
+/* Móviles (≤767px) */
+@media (max-width: 767px) {
+  .products-section {
+    padding: 40px 0;
+  }
+  
+  .section-title {
+    font-size: 24px;
+  }
+  
+  .section-subtitle {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+  
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .product-placeholder {
+    width: 260px;
+    margin: 0 auto;
+    height: 360px;
+  }
+  
+  .placeholder-image {
+    height: 200px;
+  }
+  
+  .placeholder-content {
+    padding: 12px;
+  }
+  
+  .placeholder-content h3 {
+    font-size: 16px;
+  }
+  
+  .placeholder-content p {
+    font-size: 13px;
+  }
+  
+  .additional-products {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .additional-products .product-placeholder {
+    width: 260px;
+    margin: 0 auto;
+    height: 360px;
+  }
+  
+  .show-more-button {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+  
+  /* Títulos y subtítulos de placards en móviles */
+  .placards-title {
+    padding: 10px 20px !important;
+    font-size: 24px !important;
+    letter-spacing: 1px !important;
+  }
+  
+  .placards-title::before,
+  .placards-title::after {
+    font-size: 14px !important;
+  }
+  
+  .placards-subtitle {
+    padding: 10px 18px !important;
+    font-size: 16px !important;
+    letter-spacing: 1px !important;
+  }
+  
+  .placards-subtitle::before,
+  .placards-subtitle::after {
+    font-size: 12px !important;
+  }
+  
+  /* Nombres y precios de productos en móviles */
+  .placards-section .product-name,
+  .featured-section .product-name {
+    padding: 5px 10px !important;
+    font-size: 12px !important;
+    letter-spacing: 0.5px !important;
+  }
+  
+  .placards-section .product-price,
+  .featured-section .product-price {
+    padding: 4px 8px !important;
+    font-size: 11px !important;
+    letter-spacing: 0.5px !important;
+  }
+  
+  /* Subsecciones en móviles */
+  .placards-subsection {
+    margin-bottom: 30px;
+  }
+  
+  .subsection-title {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+  
+  .subsection-title::after {
+    width: 50px;
+  }
+}

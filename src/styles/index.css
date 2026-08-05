@@ -1,0 +1,11 @@
+/* Importar todos los estilos de forma centralizada */
+@import './Global.css';
+@import './TopBanner.css';
+@import './Navbar.css';
+@import './MainContent.css';
+@import './ServicesCategories.css';
+@import './ProductsSections.css';
+@import './WhatsAppButton.css';
+@import './ProductPage.css';
+@import './Links.css';
+@import './Footer.css';

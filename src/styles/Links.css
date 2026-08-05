@@ -1,0 +1,81 @@
+/* Estilos para enlaces de React Router */
+.product-placeholder {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.product-placeholder:hover {
+  text-decoration: none;
+  color: inherit;
+  transform: translateY(-5px);
+}
+
+.product-placeholder:visited {
+  text-decoration: none;
+  color: inherit;
+}
+
+.product-placeholder:active {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Asegurar que los enlaces dentro de los productos no tengan subrayado */
+.product-placeholder a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.product-placeholder a:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Estilos para enlaces de navegación */
+.nav-menu a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-menu a:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-menu a:visited {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-menu a:active {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Estilos para enlaces sociales */
+.social-icons a,
+.social-links a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.social-icons a:hover,
+.social-links a:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+.social-icons a:visited,
+.social-links a:visited {
+  text-decoration: none;
+  color: inherit;
+}
+
+.social-icons a:active,
+.social-links a:active {
+  text-decoration: none;
+  color: inherit;
+}
+
