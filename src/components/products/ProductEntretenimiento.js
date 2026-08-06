@@ -10,6 +10,7 @@ const ProductEntretenimiento = () => {
   const [whatsappForm, setWhatsappForm] = useState({
     name: '',
     product: '',
+    locality: '',
     pickupMethod: '',
     paymentMethod: ''
   });
@@ -63,6 +64,7 @@ const ProductEntretenimiento = () => {
     setWhatsappForm({
       name: '',
       product: product ? product.name : '',
+      locality: '',
       pickupMethod: '',
       paymentMethod: ''
     });
@@ -85,6 +87,8 @@ const ProductEntretenimiento = () => {
     const message = `Hola! Mi nombre es: ${whatsappForm.name}
 
 Te hablo por el mueble: ${whatsappForm.product}
+
+Localidad: ${whatsappForm.locality}
 
 Medio de retiro: ${whatsappForm.pickupMethod}
 
@@ -219,6 +223,21 @@ El medio de pago que voy a utilizar será: ${whatsappForm.paymentMethod}`;
                   {whatsappForm.product}
                 </div>
               </div>
+
+              <div className="form-group">
+                <label htmlFor="locality">Localidad:</label>
+                <input
+                  type="text"
+                  id="locality"
+                  name="locality"
+                  value={whatsappForm.locality}
+                  onChange={handleWhatsappFormChange}
+                  className="form-input"
+                  placeholder="Tu localidad"
+                  required
+                  autoComplete="off"
+                />
+              </div>
               
               <div className="form-group">
                 <label htmlFor="pickupMethod">Medio de retiro:</label>
@@ -259,7 +278,7 @@ El medio de pago que voy a utilizar será: ${whatsappForm.paymentMethod}`;
                 type="button" 
                 className="whatsapp-chat-button"
                 onClick={openWhatsappChat}
-                disabled={!whatsappForm.name || !whatsappForm.pickupMethod || !whatsappForm.paymentMethod}
+                disabled={!whatsappForm.name || !whatsappForm.locality.trim() || !whatsappForm.pickupMethod || !whatsappForm.paymentMethod}
               >
                 <i className="fab fa-whatsapp"></i>
                 Ir al chat

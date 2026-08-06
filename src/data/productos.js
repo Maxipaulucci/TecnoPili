@@ -3,7 +3,7 @@
 export const productosDestacados = {
   'placard_victoria_jacaranda': {
     name: 'Placard Victoria\nJacarandá',
-    price: '$428.000',
+    price: '$470.000',
     description: 'MEDIDAS: 240x180x56 cm. MELAMINA 15 mm. Guías de aluminio superior e inferior. Cajones con correderas metálicas. Incluye puertas y bárrales. Los muebles vienen en caja cerrada con sus debidas instrucciones y todo lo necesario para su armado (tornillos, tarugos, clavos, etc.)',
     images: [
       '/assets/img/productos/placards/sin_baulera/placard_victoria_jacaranda/IMG_4438.jpeg',
@@ -16,7 +16,7 @@ export const productosDestacados = {
   },
   'placard_tokio': {
     name: 'Placard Tokio',
-    price: '$490.000',
+    price: '$510.000',
     description: 'MEDIDAS: 200x200x55 cm. MELAMINA 15 mm. Guías de aluminio superior e inferior. Cajones con correderas metálicas. Incluye puertas y bárrales. Sistema de ranura en los fondos para dar firmeza. Incluye espejo',
     images: [
       '/assets/img/productos/placards/sin_baulera/placard_tokio/IMG_4498.jpeg',
@@ -469,7 +469,7 @@ export const productosPlacards = {
   },
   'placard_y_baulera_milo': {
     name: 'Placard y Baulera Milo',
-    price: '$541.000',
+    price: '$561.000',
     description: 'MEDIDAS: 200x233x56 cm. MELAMINA 15 mm. Guías de aluminio superior e inferior. Cajones con correderas metálicas. Incluye puertas y bárrales. Los muebles vienen en caja cerrada con sus debidas instrucciones y todo lo necesario para su armado (tornillos, tarugos, clavos, etc.)',
     images: [
       '/assets/img/productos/placards/con_baulera/placard_y_baulera_milo/IMG_4462.jpeg',
@@ -481,7 +481,7 @@ export const productosPlacards = {
   },
   'placard_y_baulera_bony_blanco': {
     name: 'Placard y Baulera Bony Blanco',
-    price: '$473.000',
+    price: '$483.000',
     description: 'MEDIDAS: 180x233x56 cm. MELAMINA 15 mm. Guías de aluminio superior e inferior. Cajones con correderas metálicas. Incluye puertas y bárrales. Los muebles vienen en caja cerrada con sus debidas instrucciones y todo lo necesario para su armado (tornillos, tarugos, clavos, etc.)',
     images: [
       '/assets/img/productos/placards/con_baulera/placard_y_baulera_bony_blanco/IMG_4467.jpeg',
@@ -492,7 +492,7 @@ export const productosPlacards = {
   },
   'placard_y_baulera_bony_jacaranda': {
     name: 'Placard y Baulera Bony Jacarandá',
-    price: '$518.000',
+    price: '$535.000',
     description: 'MEDIDAS: 180x233x56 cm. MELAMINA 15 mm. Guías de aluminio superior e inferior. Cajones con correderas metálicas. Incluye puertas y bárrales. Los muebles vienen en caja cerrada con sus debidas instrucciones y todo lo necesario para su armado (tornillos, tarugos, clavos, etc.)',
     images: [
       '/assets/img/productos/placards/con_baulera/placard_y_baulera_bony_jacaranda/IMG_4464.jpeg',
@@ -502,7 +502,7 @@ export const productosPlacards = {
   },
   'placard_y_baulera_victoria_blanco': {
     name: 'Placard y Baulera Victoria Blanco',
-    price: '$563.000',
+    price: '$588.000',
     description: 'MEDIDAS: 240x233x56 cm. MELAMINA 15 mm. Guías de aluminio superior e inferior. Cajones con correderas metálicas. Incluye puertas y bárrales. Los muebles vienen en caja cerrada con sus debidas instrucciones y todo lo necesario para su armado (tornillos, tarugos, clavos, etc.)',
     images: [
       '/assets/img/productos/placards/con_baulera/placard_y_baulera_victoria_blanco/IMG_4473.jpeg',
@@ -514,7 +514,7 @@ export const productosPlacards = {
   },
   'placard_y_baulera_victoria_jacaranda': {
     name: 'Placard y Baulera Victoria Jacarandá',
-    price: '$611.000',
+    price: '$653.000',
     description: 'MEDIDAS: 240x233x56 cm. MELAMINA 15 mm. Guías de aluminio superior e inferior. Cajones con correderas metálicas. Incluye puertas y bárrales. Los muebles vienen en caja cerrada con sus debidas instrucciones y todo lo necesario para su armado (tornillos, tarugos, clavos, etc.)',
     images: [
       '/assets/img/productos/placards/con_baulera/placard_y_baulera_victoria_jacaranda/IMG_4476.jpeg',
